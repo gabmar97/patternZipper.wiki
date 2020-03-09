@@ -1,5 +1,4 @@
 + Week of March 2nd, 2020
-
 ---
 
 * Started coding
